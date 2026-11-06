@@ -317,21 +317,4 @@
       c.addEventListener('pointerleave', () => { c.style.transform = ''; });
     });
   }
-
-  /* ---------- Compartir ---------- */
-  const toast = $('#shareToast');
-  $('#shareBtn').addEventListener('click', async () => {
-    const data = {
-      title: 'Agenda Educativa Digital 2026–2030',
-      text: 'Se viene la nueva Agenda Educativa Digital 2026–2030 del Ministerio de Educación, Deporte y Cultura. #AgendaEducativaDigital',
-      url: location.href
-    };
-    try {
-      if (navigator.share) { await navigator.share(data); return; }
-      await navigator.clipboard.writeText(`${data.text} ${data.url}`);
-      toast.textContent = '¡Enlace copiado! Compártelo con tu comunidad educativa.';
-    } catch {
-      toast.textContent = 'Copia este enlace: ' + location.href;
-    }
-  });
 })();
