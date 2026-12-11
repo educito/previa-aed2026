@@ -14,37 +14,14 @@
   $$('.hero__years b').forEach((b, i) => b.style.setProperty('--i', i));
   requestAnimationFrame(() => document.body.classList.add('is-loaded'));
 
-  /* ---------- Nav ---------- */
-  const nav = $('#nav');
-  const toggle = $('#navToggle');
-  toggle.addEventListener('click', () => {
-    const open = nav.classList.toggle('is-open');
-    toggle.setAttribute('aria-expanded', open);
-  });
-  $$('#navLinks a').forEach(a => a.addEventListener('click', () => {
-    nav.classList.remove('is-open');
-    toggle.setAttribute('aria-expanded', 'false');
-  }));
-
+  /* ---------- Scroll progress ---------- */
   const bar = $('.scroll-progress span');
   const onScroll = () => {
-    const y = window.scrollY;
-    nav.classList.toggle('is-scrolled', y > 40);
     const max = document.documentElement.scrollHeight - innerHeight;
-    bar.style.transform = `scaleX(${max > 0 ? y / max : 0})`;
+    bar.style.transform = `scaleX(${max > 0 ? window.scrollY / max : 0})`;
   };
   addEventListener('scroll', onScroll, { passive: true });
   onScroll();
-
-  const sections = $$('main section[id]');
-  const links = $$('#navLinks a');
-  const secObs = new IntersectionObserver(entries => {
-    entries.forEach(e => {
-      if (!e.isIntersecting) return;
-      links.forEach(l => l.classList.toggle('is-active', l.getAttribute('href') === '#' + e.target.id));
-    });
-  }, { rootMargin: '-45% 0px -50% 0px' });
-  sections.forEach(s => secObs.observe(s));
 
   /* ---------- Typewriter ---------- */
   const type = $('.type');
@@ -182,15 +159,6 @@
     });
   }, { threshold: .18, rootMargin: '0px 0px -40px 0px' });
   $$('.reveal').forEach(el => revObs.observe(el));
-
-  /* ---------- Timeline fill ---------- */
-  const tlFill = $('#timelineFill');
-  new IntersectionObserver(([e], o) => {
-    if (!e.isIntersecting) return;
-    tlFill.style.width = '100%';
-    tlFill.style.setProperty('--h', '100%');
-    o.disconnect();
-  }, { threshold: .35 }).observe($('#timeline'));
 
   /* ---------- Ejes modal ---------- */
   const EJES = [

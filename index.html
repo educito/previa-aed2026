@@ -19,27 +19,6 @@
 
   <div class="scroll-progress" aria-hidden="true"><span></span></div>
 
-  <!-- ============ NAV ============ -->
-  <header class="nav" id="nav">
-    <a href="#inicio" class="brand" aria-label="Agenda Educativa Digital, inicio">
-      <span class="brand__mark">AE</span>
-      <span class="brand__dots" aria-hidden="true"></span>
-      <span class="brand__text">Agenda Educativa Digital<small>2026 – 2030</small></span>
-    </a>
-    <nav class="nav__links" id="navLinks" aria-label="Secciones">
-      <a href="#que-es">¿Qué es?</a>
-      <a href="#camino">El camino</a>
-      <a href="#ejes">5 Ejes</a>
-      <a href="#lo-que-viene">Lo que viene</a>
-      <a href="#metas">Metas 2030</a>
-      <a href="#glosario">Glosario</a>
-    </nav>
-    <a href="#programas" class="btn btn--yellow nav__cta">Programas</a>
-    <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
-      <span></span><span></span>
-    </button>
-  </header>
-
   <main>
   <!-- ============ HERO ============ -->
   <section class="hero" id="inicio">
@@ -49,7 +28,6 @@
 
     <div class="hero__inner">
       <div class="hero__copy">
-        <p class="eyebrow eyebrow--light"><span class="pulse"></span> Próximo lanzamiento · MINEDEC</p>
         <h1 class="hero__title">
           <span class="hero__ae" aria-hidden="true">AE<i class="hero__ae-dots"></i></span>
           <span class="hero__name">Agenda Educativa Digital</span>
@@ -68,10 +46,6 @@
           </div>
         </div>
 
-        <div class="hero__ctas">
-          <a href="#ejes" class="btn btn--yellow">Descubre los 5 ejes <span aria-hidden="true">→</span></a>
-          <a href="#que-es" class="btn btn--ghost">¿Qué se viene?</a>
-        </div>
       </div>
 
       <div class="hero__art" data-parallax-root>
@@ -83,10 +57,14 @@
         <div class="hero__chip hero__chip--a" data-depth="1.3">🌐 Conectividad</div>
         <div class="hero__chip hero__chip--b" data-depth="1.1">🤖 IA ética</div>
         <div class="hero__chip hero__chip--c" data-depth="1.5">📚 REDA</div>
+        <div class="hero__chip hero__chip--d" data-depth="1.2">🦾 Robótica</div>
+        <div class="hero__chip hero__chip--e" data-depth="1.4">💻 Programación</div>
+        <div class="hero__chip hero__chip--f" data-depth="1.0">📖 Recursos Educativos</div>
+        <div class="hero__chip hero__chip--g" data-depth="1.6">🌱 Sostenibilidad</div>
       </div>
     </div>
 
-    <a href="#que-es" class="hero__scroll" aria-label="Bajar a la siguiente sección"><span></span></a>
+    <a href="#que-es" class="hero__next">Siguiente <span aria-hidden="true">↓</span></a>
     <div class="hero__floor" aria-hidden="true"></div>
   </section>
 
@@ -105,7 +83,7 @@
         <div class="about__ring" aria-hidden="true"></div>
         <img src="assets/img/puntos.png" alt="" class="about__dots" aria-hidden="true">
         <img src="assets/img/nina.png" alt="Personaje de la Agenda: estudiante con visor de realidad aumentada" class="about__girl float">
-        <div class="bubble reveal" data-reveal="pop" style="--d:.5s">¡Lo que viene<br>te va a encantar! ✌️</div>
+        <div class="bubble reveal" data-reveal="pop" style="--d:.5s">Transformemos juntos<br>la educación ✌️</div>
       </div>
       <div class="about__copy">
         <p class="eyebrow reveal">Una nueva hoja de ruta</p>
@@ -119,6 +97,7 @@
           <li class="reveal" style="--d:.1s"><b>Intercultural</b><span>con contenidos en lenguas ancestrales</span></li>
           <li class="reveal" style="--d:.15s"><b>Segura</b><span>frente al ciberacoso y la violencia digital</span></li>
           <li class="reveal" style="--d:.2s"><b>Con enfoque de derechos</b><span>la educación digital como derecho habilitante</span></li>
+          <li class="reveal" style="--d:.25s"><b>Reducción de brechas</b><span>acceso equitativo a la tecnología y al aprendizaje digital</span></li>
         </ul>
         <div class="audience reveal">
           <span class="audience__label">Pensada para:</span>
@@ -132,44 +111,27 @@
   <section class="section journey" id="camino">
     <div class="container">
       <div class="section__head center">
-        <p class="eyebrow eyebrow--light reveal">No partimos desde cero</p>
-        <h2 class="h2 h2--light reveal">Diez años de aprendizajes nos traen hasta aquí</h2>
-        <p class="lead lead--light reveal">Cada agenda construyó sobre la anterior. La tercera llega para acelerar la transformación.</p>
+        <p class="eyebrow reveal">Trayectoria institucional</p>
+        <h2 class="h2 reveal">Evolución hacia una <span class="hl">Política de Estado</span></h2>
       </div>
 
-      <div class="timeline" id="timeline">
-        <div class="timeline__line"><span id="timelineFill"></span></div>
-
-        <article class="tl reveal" data-reveal="up">
-          <div class="tl__dot"></div>
-          <span class="tl__years">2017 – 2021</span>
-          <h3>Sentando las bases</h3>
-          <p>Reducción de la brecha de acceso a infraestructura y conectividad.</p>
-          <ul class="tl__facts">
-            <li><b data-count="4500" data-prefix="+">0</b> instituciones conectadas a Internet</li>
-            <li><b data-count="141000" data-prefix="+">0</b> equipos computacionales entregados</li>
-          </ul>
-        </article>
-
-        <article class="tl reveal" data-reveal="up" style="--d:.15s">
-          <div class="tl__dot"></div>
-          <span class="tl__years">2021 – 2025</span>
-          <h3>El impulso post-pandemia</h3>
-          <p>Competencias y Ciudadanía Digital como respuesta a los desafíos de la pandemia.</p>
-          <ul class="tl__facts">
-            <li><b data-count="2339">0</b> recursos educativos digitales abiertos</li>
-            <li><b data-count="25">0</b> instituciones con Clubes de Robótica</li>
-          </ul>
-        </article>
-
-        <article class="tl tl--next reveal" data-reveal="up" style="--d:.3s">
-          <div class="tl__dot"><span></span></div>
-          <span class="tl__years">2026 – 2030</span>
-          <h3>La transformación</h3>
-          <p>Una hoja de ruta que trasciende periodos administrativos, con sostenibilidad, inclusión y pertinencia.</p>
-          <div class="tl__mystery"><span>Se revela muy pronto</span><i></i><i></i><i></i></div>
-        </article>
-      </div>
+      <ol class="evo">
+        <li class="evo__step reveal" data-reveal="up">
+          <span class="evo__years">2017–2021</span>
+          <h3>Enfoque Instrumental</h3>
+          <p>Dotación inicial de equipos y conectividad básica.</p>
+        </li>
+        <li class="evo__step reveal" data-reveal="up" style="--d:.15s">
+          <span class="evo__years">2021–2025</span>
+          <h3>Impulso Post-Pandemia</h3>
+          <p>Alfabetización digital masiva y portales REDA.</p>
+        </li>
+        <li class="evo__step evo__step--now reveal" data-reveal="up" style="--d:.3s">
+          <span class="evo__years">2026–2030</span>
+          <h3>Transformación Digital</h3>
+          <p>Innovación ética, inclusión y gobernanza sostenible.</p>
+        </li>
+      </ol>
     </div>
   </section>
 
@@ -295,22 +257,17 @@
           <h3>Ciudadanía digital segura</h3>
           <p>Prevención del ciberacoso, bienestar digital, salud mental y pensamiento crítico.</p>
         </article>
+        <article class="card card--pink reveal tilt" style="--d:.28s">
+          <span class="card__emoji">📡</span>
+          <h3>Teleducación</h3>
+          <p>Un nuevo modelo con productos educomunicacionales en múltiples formatos y plataformas.</p>
+        </article>
         <article class="card card--photo card--wide reveal" style="--img:url('../assets/img/foto-innovacion.jpg');--d:.1s">
           <div class="card__body">
             <span class="card__tag">Innovación</span>
             <h3>Observatorio y Laboratorio de Innovación Educativa del Ecuador</h3>
             <p>Decisiones basadas en evidencia, buenas prácticas sistematizadas, ferias, congresos y hackáthones.</p>
           </div>
-        </article>
-        <article class="card card--navy reveal tilt" style="--d:.28s">
-          <span class="card__emoji">👩‍🏫</span>
-          <h3>Docentes TIC en cada institución</h3>
-          <p>Acompañamiento técnico-pedagógico y redes de soporte en territorio.</p>
-        </article>
-        <article class="card card--pink reveal tilt" style="--d:.32s">
-          <span class="card__emoji">📡</span>
-          <h3>Teleducación</h3>
-          <p>Un nuevo modelo con productos educomunicacionales en múltiples formatos y plataformas.</p>
         </article>
       </div>
     </div>
@@ -375,24 +332,6 @@
     </div>
   </section>
 
-  <!-- ============ GLOSARIO ============ -->
-  <section class="section glossary" id="glosario">
-    <div class="container glossary__grid">
-      <div class="glossary__intro">
-        <p class="eyebrow reveal">Palabras del futuro</p>
-        <h2 class="h2 reveal">¿Hablas el idioma de la <span class="hl">transformación digital</span>?</h2>
-        <p class="lead reveal">La Agenda trae su propio glosario. Pon a prueba lo que sabes: gira cada tarjeta.</p>
-        <div class="quiz reveal">
-          <span id="quizCount">0</span>/<span id="quizTotal">8</span> conceptos descubiertos
-          <div class="quiz__bar"><span id="quizBar"></span></div>
-        </div>
-        <img src="assets/img/gato.png" alt="" aria-hidden="true" class="glossary__cat float">
-      </div>
-
-      <div class="flips" id="flips"></div>
-    </div>
-  </section>
-
   <!-- ============ PROGRAMAS ============ -->
   <section class="section programs" id="programas">
     <img src="assets/img/puntos.png" alt="" aria-hidden="true" class="programs__dots">
@@ -422,7 +361,7 @@
         </a>
         <a class="prog reveal" style="--d:0.12s" href="https://recursos.educacion.gob.ec/wp-content/uploads/Congresos/congreso2026/index.html" target="_blank" rel="noopener">
           <span class="prog__top"><span class="prog__emoji" aria-hidden="true">🎤</span><span class="prog__tag">Congreso</span></span>
-          <h3>CITE² 2026</h3>
+          <h3>Congreso de Tecnologías Educativas</h3>
           <p>III Congreso Internacional en Guayaquil, con conferencias y talleres de especialistas sobre inteligencia artificial y robótica educativa.</p>
           <span class="prog__fact">9 y 10 de septiembre</span>
           <span class="prog__link">Visitar programa <span aria-hidden="true">↗</span><span class="sr-only"> (se abre en una pestaña nueva)</span></span>
@@ -448,7 +387,41 @@
           <span class="prog__fact">Serie de 7 episodios</span>
           <span class="prog__link">Visitar programa <span aria-hidden="true">↗</span><span class="sr-only"> (se abre en una pestaña nueva)</span></span>
         </a>
+        <a class="prog reveal" style="--d:0.36s" href="https://recursos.educacion.gob.ec/" target="_blank" rel="noopener">
+          <span class="prog__top"><span class="prog__emoji" aria-hidden="true">📚</span><span class="prog__tag">Contenidos</span></span>
+          <h3>Plataforma de Recursos Educativos Digitales</h3>
+          <p>Recursos educativos digitales abiertos para docentes, estudiantes y familias, disponibles en un solo lugar.</p>
+          <span class="prog__link">Visitar programa <span aria-hidden="true">↗</span><span class="sr-only"> (se abre en una pestaña nueva)</span></span>
+        </a>
+        <div class="prog reveal" style="--d:0.42s">
+          <span class="prog__top"><span class="prog__emoji" aria-hidden="true">🎲</span><span class="prog__tag">Comunidad</span></span>
+          <h3>Activaciones con juegos gigantes</h3>
+          <p>Experiencias lúdicas con juegos de gran formato para aprender jugando junto a la comunidad educativa.</p>
+        </div>
+        <div class="prog reveal" style="--d:0.48s">
+          <span class="prog__top"><span class="prog__emoji" aria-hidden="true">🖥️</span><span class="prog__tag">Formación</span></span>
+          <h3>Espacios Virtuales de Aprendizaje</h3>
+          <p>Entornos en línea para la formación y el acompañamiento de la comunidad educativa.</p>
+        </div>
       </div>
+    </div>
+  </section>
+
+  <!-- ============ GLOSARIO ============ -->
+  <section class="section glossary" id="glosario">
+    <div class="container glossary__grid">
+      <div class="glossary__intro">
+        <p class="eyebrow reveal">Palabras del futuro</p>
+        <h2 class="h2 reveal">¿Hablas el idioma de la <span class="hl">transformación digital</span>?</h2>
+        <p class="lead reveal">La Agenda trae su propio glosario. Pon a prueba lo que sabes: gira cada tarjeta.</p>
+        <div class="quiz reveal">
+          <span id="quizCount">0</span>/<span id="quizTotal">8</span> conceptos descubiertos
+          <div class="quiz__bar"><span id="quizBar"></span></div>
+        </div>
+        <img src="assets/img/gato.png" alt="" aria-hidden="true" class="glossary__cat float">
+      </div>
+
+      <div class="flips" id="flips"></div>
     </div>
   </section>
   </main>
