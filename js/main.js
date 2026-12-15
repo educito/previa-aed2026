@@ -49,6 +49,7 @@
     launchBar.style.width = pct + '%';
     launchPct.textContent = Math.round(pct) + '%';
     if (pct < target) requestAnimationFrame(grow);
+    else if (!reduceMotion) setTimeout(() => { pct = 0; launchBar.style.width = '0%'; launchPct.textContent = '0%'; setTimeout(grow, 700); }, 2600);
   };
   setTimeout(grow, reduceMotion ? 0 : 1200);
 
@@ -215,6 +216,7 @@
     $('#modalDesc').textContent = e.desc;
     $('#modalPurpose').textContent = e.purpose;
     $('#modalGoal').textContent = e.goal;
+    $('#modalNext').textContent = i === 4 ? 'Continuar →' : 'Siguiente eje →';
     $('#modalChips').innerHTML = e.chips.map((c, k) => `<li style="--i:${k}">${c}</li>`).join('');
     const card = modal.querySelector('.modal__card');
     card.style.animation = 'none'; card.offsetHeight; card.style.animation = '';
@@ -229,11 +231,15 @@
   const close = () => {
     modal.hidden = true;
     document.body.classList.remove('modal-open');
-    lastFocus && lastFocus.focus();
+    lastFocus && lastFocus.focus({ preventScroll: true });
   };
   $$('.eje').forEach(b => b.addEventListener('click', () => open(+b.dataset.eje)));
   $$('[data-close]', modal).forEach(b => b.addEventListener('click', close));
-  $('#modalNext').addEventListener('click', () => fill((current + 1) % 5));
+  $('#modalNext').addEventListener('click', () => {
+    if (current < 4) return fill(current + 1);
+    close();
+    $('#lo-que-viene').scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth' });
+  });
   $('#modalPrev').addEventListener('click', () => fill((current + 4) % 5));
   addEventListener('keydown', e => {
     if (modal.hidden) return;
