@@ -637,3 +637,121 @@ body.modal-open { overflow: hidden; }
 }
 @media (max-width: 480px) { .qr { flex-direction: column; text-align: center; } }
 @media (max-width: 640px) { .download .h2 { font-size: clamp(1.7rem, 7.4vw, 2.2rem); } .download .hl { white-space: normal; } }
+
+/* ---------- Lo que viene: ilustraciones blueprint ---------- */
+.card__art {
+  width: 132px; height: 100px; padding: 6px; margin-bottom: auto; overflow: visible; border-radius: 12px;
+  color: #fff; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;
+  background-image:
+    linear-gradient(color-mix(in srgb, currentColor 16%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, currentColor 16%, transparent) 1px, transparent 1px);
+  background-size: 12px 12px; background-position: -1px -1px;
+  filter: drop-shadow(0 2px 4px rgba(0, 40, 110, .22));
+}
+.card__art .c { stroke-width: .8; stroke-dasharray: 3 3; opacity: .65; }
+.card__art .m { stroke-width: 1; opacity: .85; }
+.card__art .f { fill: currentColor; stroke: none; }
+.card__art text { fill: currentColor; stroke: none; font: 600 7px ui-monospace, Menlo, monospace; opacity: .85; }
+.card--white .card__art { color: var(--blue); filter: none; }
+.card:hover .card__art { transform: scale(1.06) rotate(-3deg); }
+.bento .card.reveal .card__art .d { stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 1.8s var(--ease) calc(var(--d, 0s) + .45s); }
+.bento .card.reveal.is-visible .card__art .d { stroke-dashoffset: 0; }
+.card--yellow .card__art, .card--mint .card__art { stroke-width: 2; filter: drop-shadow(0 1px 2px rgba(8, 43, 92, .4)); }
+
+/* ---------- Programas: ilustraciones blueprint ---------- */
+.prog__art { width: 96px; height: 72px; padding: 4px; margin-bottom: 0; color: var(--blue); filter: none; stroke-width: 2.2; }
+.prog:hover .prog__art { transform: scale(1.06) rotate(-3deg); }
+.card__art { transition: transform .5s var(--ease); }
+.prog.reveal .card__art .d { stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 1.8s var(--ease) calc(var(--d, 0s) + .4s); }
+.prog.reveal.is-visible .card__art .d { stroke-dashoffset: 0; }
+
+/* ---------- Palabras del inicio: íconos blancos ---------- */
+.hero__chip { display: inline-flex; align-items: center; gap: 8px; padding-left: 7px; }
+.chip__ico {
+  display: grid; place-items: center; width: 28px; height: 28px; flex: none; border-radius: 50%;
+  background-color: var(--blue-deep);
+  background-image: linear-gradient(rgba(255,255,255,.14) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.14) 1px, transparent 1px);
+  background-size: 5px 5px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.35);
+}
+.chip__ico svg { width: 17px; height: 17px; fill: none; stroke: #fff; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+@media (max-width: 640px) { .chip__ico { width: 22px; height: 22px; } .chip__ico svg { width: 14px; height: 14px; } .hero__chip { gap: 6px; padding-left: 5px; } }
+
+/* ---------- Ilustraciones blueprint en tarjetas ---------- */
+.bp {
+  position: absolute; pointer-events: none; overflow: visible;
+  fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;
+}
+.bp .c { stroke-width: .8; stroke-dasharray: 3 3; opacity: .6; }
+.bp .m { stroke-width: 1; opacity: .8; }
+.bp .f { fill: currentColor; stroke: none; }
+.reveal .bp .d { stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 1.8s var(--ease) calc(var(--d, 0s) + .4s); }
+.reveal.is-visible .bp .d { stroke-dashoffset: 0; }
+.bp-grid {
+  background-image:
+    linear-gradient(color-mix(in srgb, currentColor 14%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, currentColor 14%, transparent) 1px, transparent 1px);
+  background-size: 12px 12px;
+}
+
+/* Pilares */
+.pillars li { position: relative; overflow: hidden; padding-right: 104px; }
+.bp--pillar { right: 14px; top: 50%; translate: 0 -50%; width: 82px; height: 62px; color: var(--blue); opacity: .9; }
+.pillars li:nth-child(2) .bp--pillar { color: #12c497; }
+.pillars li:nth-child(3) .bp--pillar { color: #d9a800; }
+.pillars li:nth-child(4) .bp--pillar { color: #c64fcb; }
+.pillars li:nth-child(5) .bp--pillar { color: #7a4dff; }
+.pillars li > b, .pillars li > span { position: relative; }
+
+/* Trayectoria */
+.evo__step { overflow: hidden; }
+.evo__step:not(:last-child) { overflow: visible; }
+.bp--evo { top: 16px; right: 16px; width: 104px; height: 78px; color: var(--blue); opacity: .85; }
+.evo__step--now .bp--evo { color: #fff; opacity: .9; }
+
+/* Metas */
+.goal { position: relative; overflow: hidden; }
+.bp--goal { right: -6px; bottom: -4px; width: 110px; height: 82px; color: var(--mint); opacity: .28; }
+.goal > :not(.bp) { position: relative; }
+@media (max-width: 640px) {
+  .pillars li { padding-right: 84px; }
+  .bp--pillar { width: 64px; height: 48px; right: 10px; }
+  .bp--evo { width: 80px; height: 60px; }
+}
+.bp--evo { position: relative; top: auto; right: auto; float: right; width: 92px; height: 69px; margin: -10px -8px 8px 12px; }
+.evo__step h3 { clear: right; }
+
+/* Glosario */
+.flip__front { overflow: hidden; }
+.bp--flip { right: 22px; top: 62px; width: 104px; height: 78px; color: var(--blue); opacity: .85; }
+.flip__front h3 { position: relative; }
+@media (max-width: 640px) { .bp--flip { width: 84px; height: 63px; top: 56px; } }
+
+/* Trayectoria: una pantalla completa en escritorio */
+@media (min-width: 901px) {
+  .journey { min-height: 100svh; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+  .journey > .container { width: min(var(--maxw), 100% - 32px); }
+  .journey .section__head { margin-bottom: clamp(40px, 6vh, 72px); }
+  .evo { gap: 56px; }
+  .evo__step {
+    display: flex; flex-direction: column; min-height: clamp(340px, 46vh, 460px);
+    padding: clamp(28px, 3.4vh, 40px) 32px clamp(30px, 3.8vh, 44px);
+  }
+  .bp--evo {
+    float: none; position: relative; margin: 0 0 24px; width: 100%; height: auto;
+    aspect-ratio: 4 / 3; max-height: clamp(150px, 22vh, 230px); align-self: center;
+  }
+  .evo__years { align-self: flex-start; margin-top: auto; }
+  .evo__step h3 { font-size: clamp(1.35rem, 1.9vw, 1.6rem); margin: 18px 0 12px; }
+  .evo__step p { font-size: 1.05rem; line-height: 1.55; }
+  .journey .next-wrap { margin-top: clamp(36px, 5vh, 60px); }
+}
+@media (min-width: 901px) {
+  .journey { padding-block: clamp(44px, 7vh, 96px); }
+  .evo__step { min-height: clamp(290px, 46vh, 460px); }
+  .bp--evo { max-height: clamp(120px, 21vh, 230px); }
+  .journey .section__head .h2 { margin-bottom: 0; }
+}
+
+/* Trayectoria: años destacados */
+.evo__years { font-size: clamp(1.05rem, 1.6vw, 1.35rem); padding: 8px 16px; border-radius: 10px; letter-spacing: .04em; font-weight: 800; }
+@media (max-width: 900px) { .evo__years { font-size: 1.1rem; padding: 7px 14px; } }
