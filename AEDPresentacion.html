@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AEDPresentación · Agenda Educativa Digital 2026–2030</title>
+  <meta name="description" content="Presentación de la Agenda Educativa Digital 2026–2030: clubes de robótica, el mundo virtual de Eugenia, campamentos, talleres y más.">
+  <meta name="theme-color" content="#008BF6">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23008BF6'/%3E%3Ctext x='32' y='43' font-family='Arial Black,Arial' font-weight='900' font-size='28' text-anchor='middle' fill='%23F9CF00'%3EAE%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/presentacion.css">
+</head>
+<body>
+
+  <main class="deck" id="deck" tabindex="-1" aria-roledescription="presentación" aria-label="AEDPresentación">
+
+    <!-- 1 · Claqueta -->
+    <section class="slide slide--clap" id="s1" aria-roledescription="diapositiva" aria-label="1 de 6: Claqueta">
+            <div class="clap__glow" aria-hidden="true"></div>
+
+      <div class="clap__wrap">
+        <button class="clapper" id="clapper" type="button" aria-label="Accionar la claqueta">
+          <span class="clapper__arm" aria-hidden="true"><i></i></span>
+          <span class="clapper__hinge" aria-hidden="true"></span>
+          <span class="clapper__base" aria-hidden="true"><i></i></span>
+          <span class="clapper__board">
+            <span class="cover__logo" aria-label="Agenda Educativa Digital">
+              <span class="cover__ae">AE<i aria-hidden="true"></i></span>
+              <span class="cover__name">Agenda Educativa Digital</span>
+              <span class="cover__years">2026 – 2030</span>
+            </span>
+            <span class="cover__rule" aria-hidden="true"></span>
+            <span class="cover__org">Ministerio de Educación, Deporte y Cultura · República del Ecuador</span>
+            <span class="cover__meta">
+              <span><em>Escena</em><b>01</b></span>
+              <span><em>Toma</em><b>01</b></span>
+              <span><em>Fecha</em><b>2026</b></span>
+            </span>
+          </span>
+        </button>
+        <p class="clap__hint">Presione <kbd>→</kbd> para comenzar</p>
+      </div>
+    </section>
+
+    <!-- 2 · Robótica -->
+    <section class="slide slide--gallery" id="s2" aria-roledescription="diapositiva" aria-label="2 de 6: Clubes de Robótica">
+      <header class="slide__head">
+        <span class="kicker">Galería 01</span>
+        <h2>Clubes de <span class="hl">Robótica</span></h2>
+        <p>Estudiantes que diseñan, construyen y programan sus propios robots.</p>
+      </header>
+      <div class="gallery" data-folder="robotica" data-label="Robótica" data-icon="robot"></div>
+    </section>
+
+    <!-- 3 · Mundo virtual de Eugenia -->
+    <section class="slide slide--gallery slide--alt" id="s3" aria-roledescription="diapositiva" aria-label="3 de 6: El mundo virtual de Eugenia">
+      <header class="slide__head">
+        <span class="kicker">Galería 02</span>
+        <h2>El mundo virtual de <span class="hl">Eugenia</span></h2>
+        <p>Un universo digital para aprender ciudadanía digital jugando.</p>
+      </header>
+      <div class="gallery" data-folder="eugenia-virtual" data-label="Mundo virtual" data-icon="world"></div>
+    </section>
+
+    <!-- 4 · Campamentos -->
+    <section class="slide slide--gallery" id="s4" aria-roledescription="diapositiva" aria-label="4 de 6: Eugenia en los campamentos">
+      <header class="slide__head">
+        <span class="kicker">Galería 03</span>
+        <h2>Eugenia en los <span class="hl">campamentos</span></h2>
+        <p>Recorriendo el país junto a estudiantes en cada campamento realizado.</p>
+      </header>
+      <div class="gallery" data-folder="campamentos" data-label="Campamento" data-icon="tent"></div>
+    </section>
+
+    <!-- 5 · Talleres -->
+    <section class="slide slide--gallery slide--alt" id="s5" aria-roledescription="diapositiva" aria-label="5 de 6: Talleres a estudiantes y docentes">
+      <header class="slide__head">
+        <span class="kicker">Galería 04</span>
+        <h2>Talleres a <span class="hl">estudiantes</span> y <span class="hl">docentes</span></h2>
+        <p>Formación práctica en tecnología, programación e innovación educativa.</p>
+      </header>
+      <div class="gallery" data-folder="talleres" data-label="Taller" data-icon="board"></div>
+    </section>
+
+    <!-- 6 · Collage -->
+    <section class="slide slide--collage" id="s6" aria-roledescription="diapositiva" aria-label="6 de 6: Collage">
+      <header class="slide__head slide__head--light">
+        <span class="kicker">Collage</span>
+        <h2>La Agenda ya está <span class="hl">en movimiento</span></h2>
+      </header>
+      <div class="collage" id="collage"></div>
+      <div class="collage__tags" aria-hidden="true">
+        <span class="tag tag--a">Robótica</span>
+        <span class="tag tag--b">Programación</span>
+        <span class="tag tag--c">REDA</span>
+        <span class="tag tag--d">Escuelas que me inspiran</span>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Controles -->
+  <nav class="controls" aria-label="Navegación de diapositivas">
+    <button class="ctl ctl--prev" id="prev" type="button" aria-label="Diapositiva anterior">←</button>
+    <ol class="dots" id="dots"></ol>
+    <span class="counter" id="counter" aria-live="polite">1 / 6</span>
+    <button class="ctl ctl--next" id="next" type="button" aria-label="Diapositiva siguiente">→</button>
+  </nav>
+  <div class="progress" aria-hidden="true"><i id="progress"></i></div>
+  <a class="home" href="index.html">Agenda <b>AED</b></a>
+
+  <!-- Visor -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox__close" id="lbClose" type="button" aria-label="Cerrar">×</button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lbPrev" type="button" aria-label="Foto anterior">←</button>
+    <img id="lbImg" alt="">
+    <button class="lightbox__nav lightbox__nav--next" id="lbNext" type="button" aria-label="Foto siguiente">→</button>
+    <span class="lightbox__count" id="lbCount" aria-live="polite"></span>
+  </div>
+
+  <script src="js/presentacion.js"></script>
+</body>
+</html>
